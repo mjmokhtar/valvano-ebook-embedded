@@ -22,7 +22,8 @@ Isi buku berlisensi **CC BY-NC-ND 4.0**, jadi mirror ini wajib:
 Yang ditambahkan ke setiap halaman HTML:
 
 1. `<meta>` CSP `upgrade-insecure-requests` + `<meta name="referrer">` — perbaikan **YouTube Error 153** yang
-   tetap jalan di hosting apa pun, bahkan tanpa `vercel.json`
+   tetap jalan di hosting apa pun, bahkan tanpa `vercel.json`; ditambah `referrerpolicy` + `https://`
+   langsung di setiap tag `<iframe>` YouTube
 2. `<link>` ke `_reader/reader.css` + Google Fonts (Playfair Display, Source Serif 4, IBM Plex Mono)
 3. Masthead + navigasi (← bab sebelumnya · daftar isi · bab berikutnya →) di atas dan bawah
 4. Catatan atribusi di footer

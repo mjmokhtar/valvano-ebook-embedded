@@ -128,7 +128,18 @@ JQ_FALLBACK = (
 )
 
 
+def fix_iframe(m):
+    tag = m.group(0)
+    if not re.search(rb"youtube", tag, re.I):
+        return tag
+    tag = re.sub(rb"http://(www\.)?youtube\.com", rb"https://www.youtube.com", tag, flags=re.I)
+    tag = re.sub(rb"\sreferrerpolicy=(\"[^\"]*\"|'[^']*'|\S+)", b"", tag, flags=re.I)
+    return tag[:7] + b' referrerpolicy="strict-origin-when-cross-origin"' + tag[7:]
+
+
 def inject(html, name):
+    # embed YouTube: paksa https + referrerpolicy di tag-nya (Error 153 = Referer tidak terkirim)
+    html = re.sub(rb"<iframe\b[^>]*>", fix_iframe, html, flags=re.I)
     # cadangan jQuery lokal kalau CDN lama (aspnetcdn/googleapis) tidak bisa diakses
     html = re.sub(rb"<script[^>]*jquery[^>]*>\s*</script>",
                   lambda m: m.group(0) + JQ_FALLBACK, html, flags=re.I)
