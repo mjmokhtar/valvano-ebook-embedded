@@ -1,0 +1,302 @@
+/* ============================================================
+   Valvano E-Book — Reader Edition
+   Lapisan tampilan saja. HTML & isi asli TIDAK diubah
+   (lisensi CC BY-NC-ND 4.0). Disisipkan oleh serve_valvano.py.
+   Gaya mengikuti "The Toaster": kertas, tinta, aksen biru.
+   ============================================================ */
+
+:root {
+  --paper: #efede6;
+  --ink: #161614;
+  --blue: #2b35c9;
+  --rule: #c9c6bc;
+  --code-bg: #e6e3d9;
+  --serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --display: 'Playfair Display', Georgia, serif;
+  --mono: 'IBM Plex Mono', 'Courier New', monospace;
+  --measure: 720px;
+}
+
+/* ───── halaman = selembar kertas ───── */
+html { background: #dcd9cf; }
+body {
+  max-width: var(--measure);
+  margin: 32px auto !important;
+  padding: 28px 44px 40px !important;
+  background: var(--paper) !important;
+  color: var(--ink) !important;
+  font-family: var(--serif) !important;
+  font-size: 18px !important;
+  line-height: 1.65 !important;
+  border-radius: 3px;
+  box-shadow: 0 1px 0 rgba(22,22,20,.06), 0 18px 40px -22px rgba(22,22,20,.35);
+  position: relative;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+/* butiran kertas halus */
+body::before {
+  content: '';
+  position: absolute; inset: 0;
+  pointer-events: none; opacity: .45; z-index: 5;
+  background-image: url("data:image/svg+xml,%3Csvg width='180' height='180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .27 0 0 0 0 .2 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ───── netralisir gaya ekspor Word ───── */
+body p, body span, body li, body td, body th, body div, body a, body b, body i, body font {
+  font-family: inherit !important;
+  font-size: inherit !important;
+  line-height: inherit !important;
+  color: inherit;
+}
+body font { color: inherit !important; }
+body div[class^="WordSection"], body div[class^="Section"] { width: auto !important; }
+p.MsoNormal, p { margin: 0 0 .9em !important; text-indent: 0 !important; }
+body [style*="margin-left"] { margin-left: 0 !important; }
+body li { margin-bottom: .35em !important; }
+body ul, body ol { padding-left: 1.4em !important; margin: 0 0 1em !important; }
+
+/* ───── judul ───── */
+h1, h2, h3, h4, h5, h6, p.MsoTitle, p.MsoSubtitle,
+h1 *, h2 *, h3 *, h4 *, p.MsoTitle *, p.MsoSubtitle * {
+  font-family: var(--display) !important;
+  color: var(--ink) !important;
+  line-height: 1.12 !important;
+  letter-spacing: -.01em;
+}
+h1, p.MsoTitle { font-size: 40px !important; font-weight: 700 !important; margin: .4em 0 .5em !important; }
+h2 { font-size: 30px !important; font-weight: 700 !important; margin: 1.8em 0 .5em !important;
+     padding-top: .55em; border-top: 1px solid var(--ink); }
+h3 { font-size: 23px !important; font-weight: 700 !important; margin: 1.5em 0 .4em !important; }
+h4, h5, h6 { font-size: 13px !important; font-family: var(--serif) !important;
+             letter-spacing: .08em; text-transform: uppercase; color: var(--blue) !important;
+             margin: 1.4em 0 .4em !important; }
+h1 *, h2 *, h3 * { font-size: inherit !important; }
+p.MsoSubtitle { font-style: italic; font-size: 19px !important; opacity: .8; }
+
+/* ───── tautan ───── */
+a, a:visited { color: var(--blue) !important; text-decoration: underline; text-underline-offset: 2px;
+               text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+
+/* ───── gambar & figure ───── */
+img {
+  max-width: 100% !important;
+  height: auto !important;
+  display: inline-block;
+  vertical-align: middle;
+  mix-blend-mode: multiply;   /* latar putih gambar menyatu dengan kertas */
+}
+p:has(> img:only-child), p:has(> span > img), p:has(> a > img) { text-align: center !important; }
+p.MsoCaption, p.MsoCaption * {
+  font-size: 14px !important; font-style: italic; line-height: 1.4 !important;
+  text-align: center !important; color: #4a4843 !important; margin-top: -.3em !important;
+}
+p.MsoCaption b, p.MsoCaption b * { font-style: normal; text-transform: uppercase;
+  letter-spacing: .08em; font-size: 11px !important; color: var(--blue) !important; }
+
+/* ───── kode (Valvano pakai Courier New per baris) ───── */
+[style*="Courier"], [style*="courier"], [style*="Consolas"], code, pre, tt, kbd {
+  font-family: var(--mono) !important;
+  font-size: 14px !important;
+  line-height: 1.5 !important;
+}
+p[style*="Courier"], p:has(> span[style*="Courier"]:only-child), pre {
+  background: var(--code-bg);
+  margin: 0 !important;
+  padding: 1px 14px !important;
+  border-left: 3px solid var(--ink);
+  white-space: pre-wrap;
+  overflow-x: auto;
+}
+code, tt { background: var(--code-bg); padding: 0 .25em; border-radius: 2px; }
+
+/* ───── tabel ───── */
+table {
+  width: auto !important; max-width: 100% !important;
+  margin: 1.2em auto !important;
+  border-collapse: collapse !important;
+  font-size: 15px;
+  display: block; overflow-x: auto;
+  width: fit-content !important;
+  border: 0 !important;
+}
+td, th { padding: 4px 10px !important; border-color: var(--rule) !important;
+         width: auto !important; vertical-align: top; }
+table p { margin: 0 !important; }
+
+/* ───── video YouTube responsif ───── */
+iframe[src*="youtube"] {
+  width: 100% !important; height: auto !important;
+  aspect-ratio: 16 / 9;
+  border: 0; background: #111;
+  box-shadow: 0 0 0 1px var(--ink);
+}
+
+hr { border: 0; border-top: 1px solid var(--rule); margin: 2em 0; }
+
+/* ───── masthead & navigasi (disisipkan server) ───── */
+.vr-mast { margin-bottom: 26px; font-family: var(--serif); }
+.vr-rule { height: 8px; border-top: 1px solid var(--ink); border-bottom: 3px solid var(--ink); }
+.vr-meta {
+  display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  padding: 7px 0; font-size: 10px !important; line-height: 1 !important;
+  letter-spacing: .08em; text-transform: uppercase;
+}
+.vr-title {
+  margin: 4px 0 8px; text-align: center;
+  font-family: var(--display) !important; font-weight: 700;
+  font-size: clamp(34px, 7vw, 58px) !important; line-height: 1 !important;
+  letter-spacing: -.02em;
+}
+.vr-title a, .vr-title a:visited { color: var(--ink) !important; text-decoration: none; }
+.vr-nav {
+  display: flex; justify-content: space-between; align-items: center; gap: 10px;
+  padding: 9px 0; border-bottom: 1px solid var(--rule);
+  font-size: 12px !important; line-height: 1.3 !important;
+  letter-spacing: .06em; text-transform: uppercase;
+}
+.vr-nav a { text-decoration: none !important; }
+.vr-nav a:hover { text-decoration: underline !important; }
+.vr-nav .vr-mid { text-align: center; flex: 1; }
+.vr-nav .vr-side { flex: 1; }
+.vr-nav .vr-side:last-child { text-align: right; }
+.vr-foot { margin-top: 40px; }
+.vr-foot .vr-nav { border-bottom: 0; border-top: 1px solid var(--rule); }
+.vr-note { text-align: center; font-size: 11px !important; opacity: .75; margin-top: 10px !important;
+           line-height: 1.5 !important; }
+
+/* ───── layar kecil ───── */
+@media (max-width: 640px) {
+  html { background: var(--paper); }
+  body { margin: 0 !important; padding: 18px 18px 28px !important; font-size: 17px !important;
+         border-radius: 0; box-shadow: none; }
+  h1, p.MsoTitle { font-size: 31px !important; }
+  h2 { font-size: 25px !important; }
+  h3 { font-size: 20px !important; }
+  .vr-nav { font-size: 11px !important; }
+  .vr-nav .vr-mid { display: none; }
+}
+
+/* ───── cetak ───── */
+@media print {
+  html, body { background: #fff !important; box-shadow: none; }
+  body::before, .vr-nav { display: none; }
+  iframe { display: none; }
+}
+
+/* ============ penyesuaian struktur asli Valvano ============ */
+
+/* teks rata kiri (justify Word bikin "sungai" spasi); inline center tetap */
+body p, body li { text-align: left; hyphens: auto; }
+
+/* judul bab = baris PERTAMA dari paragraf center pertama di Section1;
+   sisa paragraf (subjudul setelah <br>) & paragraf center berikutnya = deck miring kecil */
+div[class*="Section1"] > p[align="center"],
+div[class*="Section1"] > p[align="center"] * {
+  font-size: 15px !important; font-style: italic !important; font-weight: 400 !important;
+  line-height: 1.5 !important; color: #4a4843 !important;
+}
+div[class*="Section1"] > p[align="center"] { margin-bottom: 4px !important; }
+div[class*="Section1"] > p[align="center"]:first-of-type * { font-size: inherit !important;
+  font-style: inherit !important; font-weight: inherit !important; color: inherit !important; }
+div[class*="Section1"] > p[align="center"]:first-of-type { margin-top: 18px !important; }
+div[class*="Section1"] > p[align="center"]:first-of-type::first-line {
+  font-family: var(--display);
+  font-weight: 700;
+  font-style: normal;
+  font-size: 44px;
+  line-height: 1.5;
+  color: var(--ink);
+  letter-spacing: -.015em;
+}
+
+/* drop cap di paragraf pembuka (kelas dipasang oleh skrip kecil dari server) */
+p.vr-lead::first-letter {
+  float: left;
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 4.1em;
+  line-height: .82;
+  padding: .06em .08em 0 0;
+  color: var(--ink);
+}
+p.vr-lead { border-top: 1px solid var(--ink); padding-top: 18px !important; margin-top: 18px !important; }
+
+/* tabel layout (Learning Objectives, daftar isi) jangan dikecilkan */
+table { font-size: 16px; }
+table[border="0"], table:not([border]) { display: table; width: 100% !important; }
+table[border="0"] td, table:not([border]) td { border: 0 !important; }
+
+/* label tabel & checkpoint */
+p.TableHeading, p.TableHeading * {
+  font-size: 14px !important; font-style: italic; text-align: center !important;
+  color: #4a4843 !important; margin-left: 0 !important;
+}
+p.Checkpoint {
+  border-left: 3px solid var(--blue); padding: 6px 12px !important;
+  background: rgba(43,53,201,.05); font-size: 16px !important;
+}
+p.Checkpoint:has(> span:only-child:empty), p.Checkpoint:not(:has(*)) { display: none; }
+button {
+  font-family: var(--serif); font-size: 12px; letter-spacing: .06em; text-transform: uppercase;
+  background: var(--ink); color: var(--paper); border: 0; padding: 3px 9px; border-radius: 2px;
+  cursor: pointer;
+}
+button:hover { background: var(--blue); }
+
+/* kode multi-baris: <p> berisi <b><span Courier> */
+p.MsoNormal:has(> b > span[style*="Courier"]:only-child),
+p.MsoNormal:has(> span[style*="Courier"]:only-child),
+p.code0, p.Code, p.CODE, p.prespaced {
+  background: var(--code-bg); margin: 0 !important; padding: 1px 14px !important;
+  border-left: 3px solid var(--ink); white-space: pre-wrap; overflow-x: auto;
+}
+p.MsoNormal:has(> b > span[style*="Courier"]) b { font-weight: 400; }
+
+/* jangan ganggu simulasi interaktif (Raphael SVG) */
+svg, svg * { font-family: Arial, sans-serif !important; }
+div[id*="paper"], div[id*="canvas"], div[id*="parent"] { overflow-x: auto; }
+
+/* masthead: label toaster */
+.vr-meta .vr-brand { color: var(--blue); font-weight: 700; }
+
+@media (max-width: 640px) {
+  div[class*="Section1"] > p[align="center"]:first-of-type::first-line { font-size: 30px; }
+}
+
+/* paksa rata kiri: kalahkan p.MsoBodyText{text-align:justify} dari <style> Word */
+body p.MsoBodyText, body p.MsoNormal, body p.BodyText, body p.MsoBodyText3,
+body p.BulletList, body p.Checkpoint, body li.MsoNormal,
+body p[style*="justify"], body [align="justify"] { text-align: left !important; }
+
+/* kode berbasis <p>: spasi asli pakai &nbsp;, jadi baris-baru HTML jangan ditampilkan */
+p[style*="Courier"],
+p:has(> span[style*="Courier"]:only-child),
+p.MsoNormal:has(> b > span[style*="Courier"]:only-child),
+p.MsoNormal:has(> span[style*="Courier"]:only-child),
+p.code0, p.Code, p.CODE, p.prespaced { white-space: normal !important; }
+
+/* judul & deck bab selalu di tengah */
+div[class*="Section1"] > p[align="center"] { text-align: center !important; }
+
+@media (max-width: 640px) {
+  .vr-meta { justify-content: center; }
+  .vr-meta span:first-child, .vr-meta span:last-child { display: none; }
+}
+
+/* simulasi interaktif: dibentangkan seperti lembar lipat, lebih lebar dari kolom teks.
+   Pakai margin (bukan transform) supaya koordinat mouse Raphael tetap benar. */
+html { overflow-x: hidden; }
+body div:has(> svg), body div:has(> embed), body div:has(> canvas) {
+  --plate: min(1060px, calc(100vw - 24px));
+  width: var(--plate) !important;
+  max-width: none !important;
+  margin-left: calc(50% - var(--plate) / 2) !important;
+  box-sizing: border-box;
+  padding: 14px;
+  background: var(--paper);
+  border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink);
+  box-shadow: 0 18px 40px -26px rgba(22,22,20,.35);
+  overflow-x: auto; overflow-y: hidden;
+}

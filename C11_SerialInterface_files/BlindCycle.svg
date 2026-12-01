@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/PR-SVG-20010719/DTD/svg10.dtd">
+<svg width="22cm" height="15cm" viewBox="139 68 421 282" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <g>
+    <ellipse id="in" style="fill: #ffffff" cx="273.76" cy="90.7963" rx="53" ry="18"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="273.76" cy="90.7963" rx="53" ry="18"/>
+  </g>
+  <g>
+    <rect id="wait" style="fill: #ffffff" x="160.331" y="152.796" width="228" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="160.331" y="152.796" width="228" height="36"/>
+  </g>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="248.865" y="95.0507">
+    <tspan x="248.865" y="95.0507">Input</tspan>
+  </text>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="194.354" y="176.423">
+    <tspan x="194.354" y="176.423">Wait a fixed time</tspan>
+  </text>
+  <g id="a1">
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="273.76" y1="108.796" x2="274.204" y2="143.061"/>
+    <polygon style="fill: #000000" points="274.302,150.56 269.172,140.626 274.204,143.061 279.172,140.496 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="274.302,150.56 269.172,140.626 274.204,143.061 279.172,140.496 "/>
+  </g>
+  <g>
+    <rect id="read" style="fill: #d8e5e5" x="160.331" y="232.796" width="228" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="160.331" y="232.796" width="228" height="36"/>
+  </g>
+  <g id="a2">
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="274.331" y1="188.796" x2="274.331" y2="223.06"/>
+    <polygon style="fill: #000000" points="274.331,230.56 269.331,220.56 274.331,223.06 279.331,220.56 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="274.331,230.56 269.331,220.56 274.331,223.06 279.331,220.56 "/>
+  </g>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="228.544" y="255.534">
+    <tspan x="228.544" y="255.534">Read Data</tspan>
+  </text>
+  <g>
+    <ellipse id="return" style="fill: #ffffff" cx="274.011" cy="330.796" rx="53" ry="18"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="274.011" cy="330.796" rx="53" ry="18"/>
+  </g>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="243.366" y="334.618">
+    <tspan x="243.366" y="334.618">Return</tspan>
+  </text>
+  <g id="a3">
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="274.331" y1="268.796" x2="274.082" y2="303.061"/>
+    <polygon style="fill: #000000" points="274.028,310.56 269.1,300.524 274.082,303.061 279.1,300.597 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="274.028,310.56 269.1,300.524 274.082,303.061 279.1,300.597 "/>
+  </g>
+  <text font-size="20.32" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:700" x="139.9" y="84.9">
+    <tspan x="139.9" y="84.9">Blind</tspan>
+    <tspan x="139.9" y="110.3">Cycle</tspan>
+  </text>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="428.9" y="204.1">
+    <tspan x="428.9" y="204.1">Time to wait:</tspan>
+  </text>
+  <text font-size="20.32" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:700" x="428.9" y="232.1">
+    <tspan id="waittime" x="428.9" y="232.1">-</tspan>
+  </text>
+</svg>

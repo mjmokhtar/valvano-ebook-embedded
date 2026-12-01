@@ -1,0 +1,16 @@
+﻿  span.prespaced {
+    white-space: pre;
+    font-family: monospace;
+  }
+  table.normaltable {
+	border-collapse:collapse;
+  }
+  table.normaltable td {
+    border: 1px silver solid;
+    font-size: 12px;
+    padding: 8px;
+  }
+  table.normaltable th {
+    border: 1px silver solid;
+    background-color: #CCCCCC
+  }

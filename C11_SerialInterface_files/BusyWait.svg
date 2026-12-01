@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/PR-SVG-20010719/DTD/svg10.dtd">
+<svg width="21cm" height="15cm" viewBox="139 68 403 290" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <g>
+    <polygon id="statusbox" style="fill: #ffffff" points="270.598,143.994 320.598,173.994 270.598,203.994 220.598,173.994 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="270.598,143.994 320.598,173.994 270.598,203.994 220.598,173.994 "/>
+  </g>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="240.311" y="177.35">
+    <tspan x="240.311" y="177.35">Status</tspan>
+  </text>
+  <g>
+    <ellipse id="input" style="fill: #ffffff" cx="270.611" cy="98.368" rx="53" ry="18"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="270.611" cy="98.368" rx="53" ry="18"/>
+  </g>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="245.109" y="102.622">
+    <tspan x="245.109" y="102.622">Input</tspan>
+  </text>
+  <g id="a1">
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="270.611" y1="116.368" x2="270.602" y2="134.258"/>
+    <polygon style="fill: #000000" points="270.599,141.758 265.604,131.756 270.602,134.258 275.604,131.761 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="270.599,141.758 265.604,131.756 270.602,134.258 275.604,131.761 "/>
+  </g>
+  <g>
+    <rect id="read" style="fill: #d8e5e5" x="156.575" y="240.368" width="228" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="156.575" y="240.368" width="228" height="36"/>
+  </g>
+  <g id="a2">
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="270.598" y1="203.994" x2="270.581" y2="230.632"/>
+    <polygon style="fill: #000000" points="270.576,238.132 265.582,228.129 270.581,230.632 275.582,228.135 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="270.576,238.132 265.582,228.129 270.581,230.632 275.582,228.135 "/>
+  </g>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="224.788" y="263.106">
+    <tspan x="224.788" y="263.106">Read Data</tspan>
+  </text>
+  <g>
+    <ellipse id="return" style="fill: #ffffff" cx="270.255" cy="338.368" rx="53" ry="18"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="270.255" cy="338.368" rx="53" ry="18"/>
+  </g>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="239.003" y="342.189">
+    <tspan x="239.003" y="342.189">Return</tspan>
+  </text>
+  <g id="a3">
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="270.575" y1="276.368" x2="270.326" y2="310.632"/>
+    <polygon style="fill: #000000" points="270.272,318.132 265.344,308.096 270.326,310.632 275.344,308.169 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="270.272,318.132 265.344,308.096 270.326,310.632 275.344,308.169 "/>
+  </g>
+  <g id="a4">
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="220.598,173.994 220.598,173.438 140.9,173.438 140.9,125.486 260.59,125.486 "/>
+    <polygon style="fill: #000000" points="268.09,125.486 258.09,130.486 260.59,125.486 258.09,120.486 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="268.09,125.486 258.09,130.486 260.59,125.486 258.09,120.486 "/>
+  </g>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="168.884" y="163.869">
+    <tspan x="168.884" y="163.869">Busy</tspan>
+  </text>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="279.371" y="219.72">
+    <tspan x="279.371" y="219.72">Ready</tspan>
+  </text>
+  <text font-size="20.32" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:700" x="140.506" y="84.9">
+    <tspan x="140.506" y="84.9">Busy-</tspan>
+    <tspan x="140.506" y="110.3">Wait</tspan>
+  </text>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:700" x="412.9" y="210.1">
+    <tspan x="412.9" y="210.1">Status:</tspan>
+  </text>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:700" x="491.9" y="210.1">
+    <tspan id="stattext" x="491.9" y="210.1">Busy</tspan>
+  </text>
+</svg>

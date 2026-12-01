@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/PR-SVG-20010719/DTD/svg10.dtd">
+<svg width="25cm" height="14cm" viewBox="176 87 495 279" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <rect id="put" style="fill: #ffffff; stroke-width: 2; stroke: #000000" x="442.331" y="246.796" width="228" height="36"/>
+  <g>
+    <rect  id="read" style="fill: #d8e5e5" x="442.331" y="166.796" width="228" height="36"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="442.331" y="166.796" width="228" height="36"/>
+  </g>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:700" x="510" y="114">
+    <tspan id="inttxt" x="510" y="114">Interrupt</tspan>
+  </text>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="479" y="270">
+    <tspan x="479" y="270">Put Data in Fifo</tspan>
+  </text>
+  <g id="ia1">
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="555.76" y1="122.796" x2="556.204" y2="157.061"/>
+    <polygon style="fill: #000000" points="556.302,164.561 551.172,154.626 556.204,157.061 561.172,154.497 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="556.302,164.561 551.172,154.626 556.204,157.061 561.172,154.497 "/>
+  </g>
+  <g id="ia2">
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="556.331" y1="202.796" x2="556.331" y2="237.06"/>
+    <polygon style="fill: #000000" points="556.331,244.56 551.331,234.56 556.331,237.06 561.331,234.56 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="556.331,244.56 551.331,234.56 556.331,237.06 561.331,234.56 "/>
+  </g>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="507" y="190">
+    <tspan x="507" y="190">Read Data</tspan>
+  </text>
+  <text id="retint" font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="456" y="348">
+    <tspan x="456" y="348">Return from Interrupt</tspan>
+  </text>
+  <g id="ia3">
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="556.331" y1="282.796" x2="556.082" y2="317.06"/>
+    <polygon style="fill: #000000" points="556.028,324.56 551.101,314.524 556.082,317.06 561.1,314.596 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="556.028,324.56 551.101,314.524 556.082,317.06 561.1,314.596 "/>
+  </g>
+  <g>
+    <polygon id="fifocheck" style="fill: #ffffff" points="307.598,151.994 357.598,181.994 307.598,211.994 257.598,181.994 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="307.598,151.994 357.598,181.994 307.598,211.994 257.598,181.994 "/>
+  </g>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="288.31" y="185.35">
+    <tspan x="288.31" y="185.35">Fifo</tspan>
+  </text>
+  <g>
+    <ellipse id="Input" style="fill: #ffffff" cx="307.612" cy="106.368" rx="53" ry="18"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="307.612" cy="106.368" rx="53" ry="18"/>
+  </g>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="282.11" y="110.622">
+    <tspan x="282.11" y="110.622">Input</tspan>
+  </text>
+  <g id="a1">
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="307.612" y1="124.368" x2="307.603" y2="142.258"/>
+    <polygon style="fill: #000000" points="307.599,149.758 302.604,139.756 307.603,142.258 312.604,139.761 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="307.599,149.758 302.604,139.756 307.603,142.258 312.604,139.761 "/>
+  </g>
+  <rect id="get" style="fill: #ffffff; stroke-width: 2; stroke: #000000" x="193.575" y="248.368" width="228" height="36"/>
+  <g id="a2">
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="307.598" y1="211.994" x2="307.581" y2="238.632"/>
+    <polygon style="fill: #000000" points="307.576,246.132 302.583,236.129 307.581,238.632 312.583,236.135 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="307.576,246.132 302.583,236.129 307.581,238.632 312.583,236.135 "/>
+  </g>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="218.788" y="271.106">
+    <tspan x="218.788" y="271.106">Get Data from Fifo</tspan>
+  </text>
+  <g>
+    <ellipse id="ret" style="fill: #ffffff" cx="307.256" cy="346.368" rx="53" ry="18"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="307.256" cy="346.368" rx="53" ry="18"/>
+  </g>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="276.004" y="350.19">
+    <tspan x="276.004" y="350.19">Return</tspan>
+  </text>
+  <g id="a3">
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="307.575" y1="284.368" x2="307.327" y2="318.632"/>
+    <polygon style="fill: #000000" points="307.272,326.132 302.345,316.096 307.327,318.632 312.345,316.168 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="307.272,326.132 302.345,316.096 307.327,318.632 312.345,316.168 "/>
+  </g>
+  <g id="la1">
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="257.598,181.994 257.598,181.438 177.9,181.438 177.9,133.486 297.59,133.486 "/>
+    <polygon style="fill: #000000" points="305.09,133.486 295.09,138.486 297.59,133.486 295.09,128.486 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="305.09,133.486 295.09,138.486 297.59,133.486 295.09,128.486 "/>
+  </g>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="200.884" y="171.869">
+    <tspan x="200.884" y="171.869">Empty</tspan>
+  </text>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="316.372" y="227.72">
+    <tspan x="316.372" y="227.72">Some</tspan>
+  </text>
+  <g id="intline"><line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="506" y1="122" x2="606" y2="122"/></g>
+  <g id="retline"><line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="506" y1="327" x2="606" y2="327"/></g>
+</svg>

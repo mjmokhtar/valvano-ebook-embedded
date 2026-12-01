@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/PR-SVG-20010719/DTD/svg10.dtd">
+<svg width="34cm" height="16cm" viewBox="867 62 662 320" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <g>
+    <ellipse id="main" style="fill: #ffffff" cx="999.986" cy="82" rx="53" ry="18"/>
+    <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="999.986" cy="82" rx="53" ry="18"/>
+  </g>
+  <g>
+    <rect id="A" style="fill: #ffffff" x="888" y="140" width="224" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="888" y="140" width="224" height="20"/>
+  </g>
+  <g>
+    <rect id="D" style="fill: #ffffff" x="920" y="300" width="160" height="60"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="920" y="300" width="160" height="60"/>
+  </g>
+  <g>
+    <polygon id="C" style="fill: #ffffff" points="1000,200 1050,230 1000,260 950,230 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1000,200 1050,230 1000,260 950,230 "/>
+  </g>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="980.28" y="87.6618">
+    <tspan x="980.28" y="87.6618">Main</tspan>
+  </text>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="970.954" y="233.406">
+    <tspan x="970.954" y="233.406"><tspan font-weight="bold">Status</tspan></tspan>
+  </text>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="916" y="156">
+    <tspan x="916" y="156">Other calculations</tspan>
+  </text>
+  <text font-size="20.32" style="fill: #0000ff;text-anchor:start;font-family:monospace;font-style:normal;font-weight:700" x="1124.77" y="155.82">
+    <tspan x="1124.77" y="155.82">A</tspan>
+  </text>
+  <text font-size="20.32" style="fill: #1eb01e;text-anchor:start;font-family:monospace;font-style:normal;font-weight:700" x="1516.88" y="274.702">
+    <tspan x="1516.88" y="274.702">B</tspan>
+  </text>
+  <text font-size="20.32" style="fill: #a52a2a;text-anchor:start;font-family:monospace;font-style:normal;font-weight:700" x="1064.77" y="235.82">
+    <tspan x="1064.77" y="235.82">C</tspan>
+  </text>
+  <text font-size="20.32" style="fill: #a020f0;text-anchor:start;font-family:monospace;font-style:normal;font-weight:700" x="1096.86" y="335.298">
+    <tspan x="1096.86" y="335.298">D</tspan>
+  </text>
+  <g id="a3">
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="950" y1="230" x2="879.736" y2="230"/>
+    <polygon style="fill: #000000" points="872.236,230 882.236,225 879.736,230 882.236,235 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="872.236,230 882.236,225 879.736,230 882.236,235 "/>
+  </g>
+  <g id="la2">
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="870,230 870,112 990.264,112 "/>
+    <polygon style="fill: #000000" points="997.764,112 987.764,117 990.264,112 987.764,107 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="997.764,112 987.764,117 990.264,112 987.764,107 "/>
+  </g>
+  <g id="a4">
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1000" y1="260" x2="1000" y2="290.264"/>
+    <polygon style="fill: #000000" points="1000,297.764 995,287.764 1000,290.264 1005,287.764 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1000,297.764 995,287.764 1000,290.264 1005,287.764 "/>
+  </g>
+  <g id="a1">
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="999.986" y1="100" x2="999.997" y2="130.264"/>
+    <polygon style="fill: #000000" points="999.999,137.764 994.996,127.766 999.997,130.264 1005,127.762 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="999.999,137.764 994.996,127.766 999.997,130.264 1005,127.762 "/>
+  </g>
+  <g>
+    <polygon id="read" style="fill: #ffffff" points="1358.9,160.523 1498.9,160.523 1478.9,210.522 1338.9,210.522 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1358.9,160.523 1498.9,160.523 1478.9,210.522 1338.9,210.522 "/>
+  </g>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1406.79" y="121.478">
+    <tspan id="ISR" x="1406.79" y="121.478">ISR</tspan>
+  </text>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1392.61" y="347.814">
+    <tspan id="return" x="1392.61" y="347.814">Return</tspan>
+  </text>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1372.7" y="180">
+    <tspan x="1372.7" y="180">Read <tspan font-weight="bold">Data</tspan></tspan>
+    <tspan x="1372.7" y="201.167">from Input</tspan>
+  </text>
+  <g id="ia1">
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1422.49" y1="130.703" x2="1422.23" y2="150.787"/>
+    <polygon style="fill: #000000" points="1422.13,158.287 1417.26,148.223 1422.23,150.787 1427.26,148.352 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1422.13,158.287 1417.26,148.223 1422.23,150.787 1427.26,148.352 "/>
+  </g>
+  <g id="a2">
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1000" y1="160" x2="1000" y2="190.264"/>
+    <polygon style="fill: #000000" points="1000,197.764 995,187.764 1000,190.264 1005,187.764 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1000,197.764 995,187.764 1000,190.264 1005,187.764 "/>
+  </g>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="940" y="321.046">
+    <tspan x="940" y="321.046">Process <tspan font-weight="bold">Mail</tspan></tspan>
+    <tspan x="940" y="342.213"><tspan font-weight="bold">Status</tspan>=Empty</tspan>
+  </text>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="892.54" y="216.27">
+    <tspan x="892.54" y="216.27">Empty</tspan>
+  </text>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1010" y="280">
+    <tspan x="1010" y="280">Full</tspan>
+  </text>
+  <g>
+    <rect id="B" style="fill: #ffffff" x="1342.1" y="240.522" width="160" height="60"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1342.1" y="240.522" width="160" height="60"/>
+  </g>
+  <g id="ia2">
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1422.1" y1="210.522" x2="1422.1" y2="230.786"/>
+    <polygon style="fill: #000000" points="1422.1,238.286 1417.1,228.286 1422.1,230.786 1427.1,228.286 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1422.1,238.286 1417.1,228.286 1422.1,230.786 1427.1,228.286 "/>
+  </g>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1368.37" y="264.18">
+    <tspan x="1368.37" y="264.18"><tspan font-weight="bold">Mail</tspan>=<tspan font-weight="bold">Data</tspan></tspan>
+    <tspan x="1368.37" y="285.347"><tspan font-weight="bold">Status</tspan>=Full</tspan>
+  </text>
+  <g id="ia3">
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1422.1" y1="300.522" x2="1422.01" y2="320.786"/>
+    <polygon style="fill: #000000" points="1421.98,328.286 1417.02,318.263 1422.01,320.786 1427.02,318.309 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1421.98,328.286 1417.02,318.263 1422.01,320.786 1427.02,318.309 "/>
+  </g>
+  <g id="la1">
+  <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1000,360 1000,381 870,381 870,230 "/>
+  </g>
+  <g id="ISRline" >
+  <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1382.21" y1="130" x2="1462.21" y2="130"/>
+  </g>
+  <g id="retline" >
+  <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="1381.71" y1="330" x2="1461.71" y2="330"/>
+  </g>
+  <rect style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x="1150" y="180" width="150" height="70.7914"/>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1160" y="208.03">
+    <tspan x="1160" y="208.03"><tspan font-weight="bold">Mail</tspan></tspan>
+  </text>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1160" y="238.03">
+    <tspan x="1160" y="238.03"><tspan font-weight="bold">Status</tspan></tspan>
+  </text>
+  <g>
+    <rect style="fill: #ffffff" x="1225" y="190" width="70" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x="1225" y="190" width="70" height="20"/>
+  </g>
+  <g>
+    <rect id="statusbox" style="fill: #ffffff" x="1225" y="220" width="20" height="20"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x="1225" y="220" width="20" height="20"/>
+  </g>
+  <text font-size="16.9333" style="fill: #0000ff;text-anchor:start;font-family:monospace;font-style:normal;font-weight:700" x="1230.07" y="236.059">
+    <tspan id="statdig" x="1230.07" y="236.059">0</tspan>
+  </text>
+  <text font-size="13.5467" style="fill: #0000ff;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1247.46" y="234.433">
+    <tspan id="stattext" sx="1247.46" y="234.433">Empty</tspan>
+  </text>
+  <text font-size="16.9333" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1229.57" y="205.567">
+    <tspan id="mailtext" x="1229.57" y="206.567"> </tspan>
+  </text>
+  <text font-size="10.16" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="1149.93" y="263.198">
+    <tspan x="1149.93" y="263.198">Registers and Variables</tspan>
+  </text>
+</svg>

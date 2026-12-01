@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/PR-SVG-20010719/DTD/svg10.dtd">
+<svg width="45cm" height="17cm" viewBox="64 303 894 325" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <g>
+    <polygon style="fill: #ffffff" points="253,340 357,402 252,471 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="253,340 357,402 252,471 "/>
+  </g>
+  <g>
+    <polygon style="fill: #ffffff" points="568.914,494.752 459,560 567.914,625.752 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="568.914,494.752 459,560 567.914,625.752 "/>
+  </g>
+  <text font-size="28.2222" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="504" y="568">
+    <tspan x="504" y="568">DAC</tspan>
+  </text>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="459,560 459,561 147,561 147,434 238,434 "/>
+    <polygon style="fill: #000000" points="238,439 248,434 238,429 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="238,439 248,434 238,429 "/>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="125" y1="379" x2="237" y2="379.911"/>
+    <polygon style="fill: #000000" points="236.96,384.91 247,379.992 237.041,374.911 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="236.96,384.91 247,379.992 237.041,374.911 "/>
+  </g>
+  <image x="557" y="326" width="341.632" height="154" xlink:href="ADC_comparitor_code.png"/>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="357" y1="402" x2="546" y2="402.945"/>
+    <polygon style="fill: #000000" points="545.975,407.945 556,402.995 546.025,397.945 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="545.975,407.945 556,402.995 546.025,397.945 "/>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="886" y1="560" x2="579.414" y2="560.244"/>
+    <polygon style="fill: #000000" points="579.41,555.244 569.414,560.252 579.418,565.244 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="579.41,555.244 569.414,560.252 579.418,565.244 "/>
+  </g>
+  <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="627" y1="568" x2="653" y2="549"/>
+  <text font-size="22.5778" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="628.9" y="542.8">
+    <tspan x="628.9" y="542.8">12</tspan>
+  </text>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x1="727.816" y1="480" x2="727.291" y2="549.127"/>
+    <polygon style="fill: #000000" points="722.291,549.089 727.215,559.126 732.291,549.165 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="722.291,549.089 727.215,559.126 732.291,549.165 "/>
+  </g>
+  <text font-size="28.2222" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:oblique;font-weight:normal" x="64.9" y="386.5">
+    <tspan x="64.9" y="386.5">Vin</tspan>
+  </text>
+  <text font-size="28.2222" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:oblique;font-weight:normal" x="68.9" y="469.5">
+    <tspan x="68.9" y="469.5">Vdac</tspan>
+  </text>
+  <text font-size="28.2222" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="218.9" y="548.5">
+    <tspan x="218.9" y="548.5">Guess:</tspan>
+  </text>
+  <text font-size="28.2222" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:oblique;font-weight:normal" x="372.9" y="389.5">
+    <tspan x="372.9" y="389.5">Z</tspan>
+  </text>
+  <text font-size="40" style="fill: red;text-anchor:start;font-family:monospace;font-style:normal;font-weight:bold" x="426.9" y="389.5">
+    <tspan id="highlow" x="412.9" y="389.5"></tspan>
+  </text>
+  <text font-size="40" style="fill: red;text-anchor:start;font-family:monospace;font-style:normal;font-weight:bold" x="336.9" y="548.5">
+    <tspan id="guess" x="336.9" y="548.5"></tspan>
+  </text>
+  <text font-size="28.2222" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:oblique;font-weight:normal" x="890.9" y="566.5">
+    <tspan x="890.9" y="566.5">Dout</tspan>
+  </text>
+  <text font-size="28.2222" style="fill: #000000;text-anchor:start;font-family:monospace;font-style:normal;font-weight:normal" x="200.9" y="326.5">
+    <tspan x="200.9" y="326.5">Comparator</tspan>
+  </text>
+</svg>
