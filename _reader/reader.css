@@ -300,3 +300,11 @@ body div:has(> svg), body div:has(> embed), body div:has(> canvas) {
   box-shadow: 0 18px 40px -26px rgba(22,22,20,.35);
   overflow-x: auto; overflow-y: hidden;
 }
+
+/* pengganti embed YouTube saat halaman dibuka sebagai file lokal */
+a.vr-yt {
+  display: inline-block; padding: 10px 16px; margin: 6px 0;
+  background: var(--ink); color: var(--paper) !important; text-decoration: none !important;
+  font-size: 13px !important; letter-spacing: .06em; text-transform: uppercase; border-radius: 2px;
+}
+a.vr-yt:hover { background: var(--blue); }
