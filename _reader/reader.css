@@ -308,3 +308,21 @@ a.vr-yt {
   font-size: 13px !important; letter-spacing: .06em; text-transform: uppercase; border-radius: 2px;
 }
 a.vr-yt:hover { background: var(--blue); }
+
+/* judul tanpa <br> (mis. halaman Contents): seluruh paragraf = judul,
+   jadi baris yang turun tidak berubah jadi deck kecil miring */
+div[class*="Section1"] > p[align="center"]:first-of-type:not(:has(br)) {
+  font-family: var(--display) !important;
+  font-size: clamp(28px, 5vw, 38px) !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  line-height: 1.2 !important;
+  color: var(--ink) !important;
+  letter-spacing: -.015em;
+  text-wrap: balance;
+}
+div[class*="Section1"] > p[align="center"]:first-of-type:not(:has(br))::first-line {
+  font-size: inherit;
+  line-height: inherit;
+}
+div[class*="Section1"] > p[align="center"]:first-of-type:not(:has(br)) * { line-height: inherit !important; }
